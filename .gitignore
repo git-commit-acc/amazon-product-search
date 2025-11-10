@@ -1,24 +1,5 @@
 # Large data files
-data/
 *.csv
 *.pkl
 *.h5
 *.txt
-
-# Model files
-src/model_dl/*.h5
-src/model_dl/*.pkl
-src/fuzzy_search/*.pkl
-src/ensemble_ranker/*.txt
-
-# Python
-__pycache__/
-*.py[cod]
-venv/
-*.egg-info/
-
-# Keep structure
-!data/.gitkeep
-!src/model_dl/.gitkeep
-!src/fuzzy_search/.gitkeep
-!src/ensemble_ranker/.gitkeep
