@@ -6,4 +6,18 @@ data/
 */src/model_dl/dnn_model.h5
 */src/ensemble_ranker/ranker_model.txt
 */data/processed_products.csv
+*/data/kaggle_ecommerce_data.csv# Large files ignored
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.joblib
+*.onnx
+*.pickle
+*.pkl
+*.weights
+# Large files ignored
+*/data/processed_products.csv
 */data/kaggle_ecommerce_data.csv
+*/src/fuzzy_search/fuzzy_index.pkl
