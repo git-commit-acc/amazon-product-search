@@ -1,23 +1,24 @@
-# Large data & model files
-*.pkl
-*.csv
+# Large data files
 data/
-*/src/fuzzy_search/fuzzy_index.pkl
-*/src/model_dl/dnn_model.h5
-*/src/ensemble_ranker/ranker_model.txt
-*/data/processed_products.csv
-*/data/kaggle_ecommerce_data.csv# Large files ignored
-*.h5
-*.pt
-*.pth
-*.ckpt
-*.bin
-*.joblib
-*.onnx
-*.pickle
+*.csv
 *.pkl
-*.weights
-# Large files ignored
-*/data/processed_products.csv
-*/data/kaggle_ecommerce_data.csv
-*/src/fuzzy_search/fuzzy_index.pkl
+*.h5
+*.txt
+
+# Model files
+src/model_dl/*.h5
+src/model_dl/*.pkl
+src/fuzzy_search/*.pkl
+src/ensemble_ranker/*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+*.egg-info/
+
+# Keep structure
+!data/.gitkeep
+!src/model_dl/.gitkeep
+!src/fuzzy_search/.gitkeep
+!src/ensemble_ranker/.gitkeep
