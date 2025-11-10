@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+tensorflow>=2.10.0
+lightgbm
+fuzzywuzzy
+python-levenshtein
+fastapi
+uvicorn
+gensim
+fastapi
+uvicorn[standard]==0.22.0
+sentence-transformers
+fuzzywuzzy==0.18.0
+python-Levenshtein
+pickle-mixin
