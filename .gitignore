@@ -4,3 +4,4 @@
 data/
 src/fuzzy_search/fuzzy_index.pkl
 src/model_dl/dnn_model.h5
+src/ensemble_ranker/ranker_model.txt
