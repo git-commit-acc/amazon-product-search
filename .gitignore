@@ -1,5 +1,5 @@
-data/
+# Large data & model files
 *.pkl
-*.h5
-*.bin
 *.csv
+data/
+src/fuzzy_search/fuzzy_index.pkl
